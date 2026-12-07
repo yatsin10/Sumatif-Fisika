@@ -1,0 +1,8 @@
+{
+  "name": "Simulasi CATASN — Evaluasi Sumatif Matematika",
+  "description": "Website simulasi ujian interaktif bergaya CAT ASN (CPNS) untuk 35 soal Matematika dengan timer hitung mundur 90 menit, penilaian otomatis penuh termasuk rubrik AI uraian, review jawaban, dan analisis hasil mendalam.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
